@@ -1,0 +1,5 @@
+.env
+.plaid_access
+__pycache__/
+*.py[cod]
+.venv/
